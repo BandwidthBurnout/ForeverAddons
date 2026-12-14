@@ -1,1 +1,27 @@
-print("hello world!")
+local addon_name, addon_table = ...
+local addon_defaults = {
+    hidden = false,
+    angle_of_addon_on_minimap = 23,
+}
+local addon_character_settings = {}
+
+print("Loaded AddOn: " .. addon_name) -- temp
+
+local frame = CreateFrame("Frame")
+frame:RegisterEvent("ADDON_LOADED")
+frame:SetScript("OnEvent", function(self, event, loaded_addon)
+    if event = "ADDON_LOADED" and loaded_addon == addon_name then
+        HealSpellsAnalysisDB = HealSpellsAnalysisDB or {}
+        for k, v in pairs(defaults) do
+            if HealSpellsAnalysisDB[k] == nil then
+                HealSpellsAnalysisDB[k] = v
+            end
+        end
+    end
+end
+)
+
+print("hidden = " .. hidden)
+print("angle_of_addon_on_minimap = " .. angle_of_addon_on_minimap)
+
+-- HealSpellsAnalysis = HealSpellsAnalysis or { angle = 45, hide = false } -- variable for angle that's stored

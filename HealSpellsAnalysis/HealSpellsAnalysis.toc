@@ -1,3 +1,5 @@
 ## Interface: 16001
+## SavedVariables: HealSpellsAnalysisDB
+## SavedVariablesPerCharacter:  HealSpellsAnalysisCharDB
 
 HealSpellsAnalysis.lua
