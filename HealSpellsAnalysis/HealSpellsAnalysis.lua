@@ -24,4 +24,6 @@ end
 print("hidden = " .. hidden)
 print("angle_of_addon_on_minimap = " .. angle_of_addon_on_minimap)
 
+HealSpellsAnalysisDB.angle_of_addon_on_minimap = math.abs((HealSpellsAnalysisDB.angle_of_addon_on_minimap - 1) % 360)
+
 -- HealSpellsAnalysis = HealSpellsAnalysis or { angle = 45, hide = false } -- variable for angle that's stored
