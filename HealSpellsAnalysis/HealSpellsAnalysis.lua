@@ -1,7 +1,7 @@
 local addon_name, addon_table = ...
 local addon_defaults = {
     hidden = false,
-    angle_of_addon_on_minimap = 23,
+    angle_of_addon_on_minimap = 23
 }
 local addon_character_settings = {}
 
@@ -18,8 +18,7 @@ frame:SetScript("OnEvent", function(self, event, loaded_addon)
             end
         end
     end
-end
-)
+end)
 
 print("hidden = " .. hidden)
 print("angle_of_addon_on_minimap = " .. angle_of_addon_on_minimap)
